@@ -395,7 +395,7 @@ function submitInquiry(event: FormEvent<HTMLFormElement>) {
     `Requirements: ${needs}`,
   ].join("\n");
 
-  const whatsappNumber = "6285117589755";
+  const whatsappNumber = "628179839755";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message )}`;
 
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
