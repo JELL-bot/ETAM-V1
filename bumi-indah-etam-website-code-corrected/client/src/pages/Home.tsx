@@ -25,10 +25,10 @@ const imagePath = `${import.meta.env.BASE_URL}images/`;
 
 const assets = {
   hero: `${imagePath}hero.jpg`,
-  interior: `${imagePath}interior.jpg`,
+  interior: `${imagePath}interior.png`,
   loading: `${imagePath}loading.jpg`,
   aerial: `${imagePath}aerial.jpg`,
-  logo: `${imagePath}logo.png`,
+  logo: `${imagePath}logo.jpeg`,
 };
 
 const copy = {
