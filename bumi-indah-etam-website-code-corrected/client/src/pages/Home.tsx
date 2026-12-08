@@ -26,7 +26,7 @@ const imagePath = `${import.meta.env.BASE_URL}images/`;
 const assets = {
   hero: `${imagePath}hero.jpg`,
   interior: `${imagePath}interior.jpg`,
-  loading: `${imagePath}loading bay.jpg`,
+  loading: `${imagePath}loading.jpg`,
   aerial: `${imagePath}aerial.jpg`,
   logo: `${imagePath}logo.png`,
 };
