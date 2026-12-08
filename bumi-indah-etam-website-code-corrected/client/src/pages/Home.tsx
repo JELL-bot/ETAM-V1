@@ -21,12 +21,14 @@ import {
 
 type Locale = "en" | "zh" | "id";
 
+const imagePath = `${import.meta.env.BASE_URL}images/`;
+
 const assets = {
-  hero: "/manus-storage/harbour-ledger-hero_de54f6f8.jpg",
-  interior: "/manus-storage/harbour-ledger-interior_133458d5.jpg",
-  loading: "/manus-storage/harbour-ledger-loading_415eaf37.jpg",
-  aerial: "/manus-storage/harbour-ledger-aerial_34377d70.jpg",
-  logo: "/manus-storage/harbour-ledger-logo_782eb2d6.png",
+  hero: `${imagePath}hero.jpg`,
+  interior: `${imagePath}interior.jpg`,
+  loading: `${imagePath}loading bay.jpg`,
+  aerial: `${imagePath}aerial.jpg`,
+  logo: `${imagePath}logo.png`,
 };
 
 const copy = {
